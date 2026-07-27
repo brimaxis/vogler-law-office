@@ -2,7 +2,6 @@ import {
   HiArrowRight,
   HiBriefcase,
   HiGlobeAlt,
-  HiHome,
   HiScale,
   HiUserGroup,
 } from "react-icons/hi";
