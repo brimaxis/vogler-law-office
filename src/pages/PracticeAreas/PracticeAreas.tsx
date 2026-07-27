@@ -2,7 +2,6 @@ import {
   HiArrowRight,
   HiBriefcase,
   HiGlobeAlt,
-  HiHome,
   HiScale,
   HiUserGroup,
 } from "react-icons/hi";
@@ -41,7 +40,7 @@ const practiceAreas = [
     title: "Real Estate Law",
     description:
       "Legal guidance for residential and commercial property transactions, agreements and related disputes.",
-    icon: HiHome,
+    icon: HiScale,
     path: "/practice-areas/real-estate-law",
   },
 ];
