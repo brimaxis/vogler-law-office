@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #061d34;
+  background-color: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-width: 320px;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #ffffff;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img,
+picture,
+svg,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: #ffffff;
+  background-color: #c9913d;
+}
+/* CTA text-color safeguard: preserves the intended Tailwind text colors. */
+[class~="text-white"] {
+  color: #ffffff !important;
+}
+
+[class~="text-[#061d34]"],
+[class~="text-[#061D34]"] {
+  color: #061d34 !important;
+}
+
+[class~="text-[#d39a3c]"],
+[class~="text-[#C99845]"] {
+  color: #d39a3c !important;
+}
+
+[class~="hover:text-white"]:hover {
+  color: #ffffff !important;
+}
+
+[class~="hover:text-[#061d34]"]:hover,
+[class~="hover:text-[#061D34]"]:hover {
+  color: #061d34 !important;
+}
+
+[class~="hover:text-[#d39a3c]"]:hover,
+[class~="hover:text-[#C99845]"]:hover {
+  color: #d39a3c !important;
+}
