@@ -12,41 +12,6 @@ import { Link } from "react-router-dom";
 
 import Footer from "../../components/layout/Footer/Footer";
 
-const practiceAreas = [
-  {
-    title: "Family Law",
-    description:
-      "Guidance for divorce, child custody, child support, visitation, premarital agreements and domestic violence protection matters.",
-    icon: HiUserGroup,
-    image: "/images/practice/family-law.jpg",
-    path: "/practice-areas/family-law",
-  },
-  {
-    title: "Immigration Law",
-    description:
-      "Representation for individuals, families and businesses navigating immigration processes and cross-border legal matters.",
-    icon: HiGlobeAlt,
-    image: "/images/practice/immigration-law.jpg",
-    path: "/practice-areas/immigration-law",
-  },
-  {
-    title: "Estate Planning",
-    description:
-      "Thoughtful planning designed to protect your assets, preserve your wishes and provide security for the people you love.",
-    icon: HiDocumentText,
-    image: "/images/practice/estate-planning.jpg",
-    path: "/practice-areas/estate-planning",
-  },
-  {
-    title: "Brazilian Business and Tax Law",
-    description:
-      "Legal support for business formation, contracts, taxation, asset protection and matters involving the United States and Brazil.",
-    icon: HiBriefcase,
-    image: "/images/practice/brazilian-business-law.jpg",
-    path: "/practice-areas/brazilian-business-tax-law",
-  },
-];
-
 const approachItems = [
   {
     title: "Personalized Strategy",
