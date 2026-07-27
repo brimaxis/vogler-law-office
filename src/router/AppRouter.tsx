@@ -2,17 +2,17 @@ import { Route, Routes } from "react-router-dom";
 
 import MainLayout from "../layouts/MainLayout";
 
-import AboutPage from "../pages/About/AboutPage";
-import ContactPage from "../pages/Contact/ContactPage";
-import HomePage from "../pages/Home/HomePage";
+import AboutPage from "../pages/about/AboutPage";
+import ContactPage from "../pages/contact/ContactPage";
+import HomePage from "../pages/home/HomePage";
 import LegalDisclaimerPage from "../pages/LegalDisclaimer/LegalDisclaimerPage";
 import PracticeAreasPage from "../pages/PracticeAreas/PracticeAreasPage";
 import PrivacyPage from "../pages/Privacy/PrivacyPage";
-import LegalInsightsPage from "../pages/Resources/LegalInsightsPage";
-import ResourcesFaqPage from "../pages/Resources/ResourcesFaqPage";
-import ResourcesPage from "../pages/Resources/ResourcesPage";
-import TeamPage from "../pages/Team/TeamPage";
-import TestimonialsPage from "../pages/Testimonials/TestimonialsPage";
+import LegalInsightsPage from "../pages/resources/LegalInsightsPage";
+import ResourcesFaqPage from "../pages/resources/ResourcesFaqPage";
+import ResourcesPage from "../pages/resources/ResourcesPage";
+import TeamPage from "../pages/team/TeamPage";
+import TestimonialsPage from "../pages/testimonials/TestimonialsPage";
 
 export default function AppRouter() {
   return (
