@@ -1,12 +1,10 @@
 import {
   HiArrowRight,
-  HiBriefcase,
   HiDocumentText,
   HiGlobeAlt,
   HiHome,
   HiOutlineScale,
   HiShieldCheck,
-  HiUserGroup,
 } from "react-icons/hi";
 import { Link } from "react-router-dom";
 
